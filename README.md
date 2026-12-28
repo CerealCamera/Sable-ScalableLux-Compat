@@ -1,3 +1,5 @@
+This mod is available on [Modrinth](https://modrinth.com/project/Iku0dQ4W) and [Curseforge](https://www.curseforge.com/minecraft/mc-mods/sable-scalablelux-compat)
+
 <div align="center">
 <img width=512 height=512 alt="Immersive Snow Reloaded Icon" src="src/main/resources/icon.png"/>
 <h1>Sable ScalableLux Compat</h1>
