@@ -1,5 +1,5 @@
 <div align="center">
-<img style="width:512px;height:512px;" alt="Immersive Snow Reloaded Icon" src="src/main/resources/icon.png"/>
+<img width=512 height=512 alt="Immersive Snow Reloaded Icon" src="src/main/resources/icon.png"/>
 <h1>Sable ScalableLux Compat</h1>
 </div>
 
